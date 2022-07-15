@@ -1,5 +1,5 @@
 Từng sảnh chơi THA BET, trò chơi và cấp bậc hội viên khác nhau nhà cái sẽ hoàn trả tiền với mức khác nhau, dao động tư 0.6% – 1.0%. Tiền hoàn trả cực cao tại nhà cái THA BET được áp dụng tại các sảnh chơi sau : KU Casino (THA Casino), THA Thể Thao, KU Thể Thao và 3D Games (riêng Lotto không tính tiền hoàn trả).
-GAME [https://thabet.co/](THA CASINO)
+GAME [THA CASINO](https://thabet.co/)
 Có thể nói kho trò chơi của Thabet CASINO chính là thế mạnh của nhà cái này. Các trò chơi tại đây rất đa dạng, phong phú. Đặc biệt là có tỷ lệ ăn cược cực cao giúp anh em có được chiến thắng. Cụ thể như sau:
 Thể thao THA BET
 THA Thể Thao, KU Thể Thao là những sảnh cá cược bóng đá đặc trưng
